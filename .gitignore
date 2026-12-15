@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.qwen/
+*.log
+# your own settings; config.example.json is the shared one
+config.json

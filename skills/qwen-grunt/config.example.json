@@ -1,0 +1,12 @@
+{
+  "agent": "pi",
+  "server_url": "http://127.0.0.1:8080/v1",
+  "model": "qwen4-35b-a3b-ud-q4_k_xl",
+  "pi_provider": "local",
+  "pi_thinking": "high",
+  "command": null,
+  "max_minutes": 30,
+  "max_output_tokens": 100000,
+  "max_turns": 80,
+  "start_hint": "strata launch --family qwen4-35b-a3b --model ud-q4_k_xl"
+}

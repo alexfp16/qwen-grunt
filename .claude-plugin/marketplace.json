@@ -1,0 +1,11 @@
+{
+  "name": "qwen-grunt",
+  "owner": { "name": "Alex" },
+  "plugins": [
+    {
+      "name": "qwen-grunt",
+      "source": "./",
+      "description": "Claude Code plans and checks; a local model does the bulk of the coding work."
+    }
+  ]
+}

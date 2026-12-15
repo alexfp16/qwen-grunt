@@ -1,0 +1,7 @@
+{
+  "name": "qwen-grunt",
+  "version": "0.1.2",
+  "author": { "name": "Alex" },
+  "license": "MIT",
+  "description": "Claude Code plans and checks; a free local model (Qwen4 or any local LLM) does the bulk of the coding work, to stretch your Claude usage."
+}
