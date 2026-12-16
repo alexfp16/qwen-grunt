@@ -6,6 +6,8 @@ tests and reads the big logs. Your Claude usage goes on the parts that need judg
 
 It pays off on big writing jobs. On small ones it roughly breaks even and takes longer.
 
+Video with the full tests: [Claude Code With a Local LLM: Up to 45% Less Usage on Big Jobs](https://youtu.be/1oHdKkF1pcU)
+
 ## Results
 
 Five coding tasks, three runs each with Claude alone and with the skill: 30 runs, all 30 passed hidden tests.
